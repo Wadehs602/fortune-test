@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>本週運勢測驗</title>
+  <style>
+    body {
+      font-family: Arial, "微軟正黑體";
+      background: #fafafa;
+      text-align: center;
+      padding: 50px;
+    }
+    h1 {
+      color: #333;
+    }
+    input, button {
+      margin: 10px;
+      padding: 10px 15px;
+      font-size: 16px;
+    }
+    button {
+      background: #333;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #555;
+    }
+#result {
+      margin-top: 30px;
+      font-size: 20px;
+      color: #222;
+      font-weight: 500;
+      letter-spacing: 1px;
+    }
+
+    /* ✅ 讓圖片置中 */
+    #fortuneImage {
+      display: block;
+      margin: 20px auto; /* 水平置中 */
+      width: 200px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <h1>輸入生日，看看這週的運勢 🌙</h1>
+  <input type="date" id="birthday" />
+  <button onclick="getFortune()">查看結果</button>
+  <div id="result"></div>
+<img id="fortuneImage" src="" alt="" style="margin-top:20px; width:200px; display:none;">
+
+  <script src="script.js"></script>
+</body>
+</html>
